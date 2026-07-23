@@ -1,0 +1,16 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Secrets
+.env
+*.key
+keystore/
+*.pem
+
+# Node (si jamais)
+node_modules/
+
+# Divers
+.DS_Store
